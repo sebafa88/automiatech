@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AutomIA · Consulente AI per PMI italiane | Sebastiano Facco</title>
-  <meta name="description" content="Sebastiano Facco, consulente AI freelance per PMI e professionisti italiani. Capisci dove l'AI fa davvero la differenza. 15 minuti gratuiti.">
+  <title>Consulente AI per PMI e studi professionali | AutomIA</title>
+  <meta name="description" content="Consulente AI per PMI e studi professionali. Capisci dove l'AI ti aiuta davvero — e dove no — prima di spendere. 15 minuti gratuiti, anche di persona in Veneto.">
   <link rel="canonical" href="https://automiatech.it/">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=3">
@@ -12,14 +12,14 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://automiatech.it/">
-  <meta property="og:title" content="AutomIA · Consulente AI per PMI italiane">
-  <meta property="og:description" content="Sebastiano Facco — consulente AI per PMI e professionisti italiani. Capisci dove l'AI fa davvero la differenza. 15 minuti gratuiti per iniziare.">
+  <meta property="og:title" content="Consulente AI per PMI e studi professionali | AutomIA">
+  <meta property="og:description" content="Consulente AI per PMI e studi professionali. Capisci dove l'AI ti aiuta davvero — e dove no — prima di spendere. 15 minuti gratuiti, anche di persona in Veneto.">
   <meta property="og:image" content="https://automiatech.it/og-image.jpg">
   <meta property="og:locale" content="it_IT">
   <meta property="og:site_name" content="AutomIA">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AutomIA · Consulente AI per PMI italiane">
-  <meta name="twitter:description" content="Consulente AI freelance per PMI e professionisti italiani. 15 minuti gratuiti.">
+  <meta name="twitter:title" content="Consulente AI per PMI e studi professionali | AutomIA">
+  <meta name="twitter:description" content="Consulente AI per PMI e studi professionali. Capisci dove l'AI ti aiuta davvero — e dove no — prima di spendere. 15 minuti gratuiti, anche di persona in Veneto.">
   <meta name="twitter:image" content="https://automiatech.it/og-image.jpg">
   <link rel="preconnect" href="https://assets.calendly.com">
   <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -170,42 +170,48 @@
     }
     .btn-ghost:hover { color: var(--charcoal); }
 
-    /* Hero card */
+    /* Hero foto + striscia di fiducia */
+    .hero h1 { text-wrap: balance; }
+    .hero h1 .nw { white-space: nowrap; }
     .hero-visual { display: flex; justify-content: center; }
-    .hero-card {
-      background: var(--dark);
-      border-radius: 20px;
-      padding: 36px;
+    .hero-photo {
+      position: relative;
       width: 100%;
-      max-width: 360px;
-      color: white;
+      max-width: 400px;
+      border-radius: 22px;
+      overflow: hidden;
+      background: var(--white);
+      border: 1px solid var(--border);
+      box-shadow: 0 18px 44px -18px rgba(15,23,42,0.28);
     }
-    .hero-card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 28px;
+    .hero-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 896 / 876;
+      object-fit: cover;
+      object-position: 50% 12%;
+      background: #E8E4DF;
     }
-    .hc-label { font-size: 0.75rem; font-weight: 600; color: #475569; text-transform: uppercase; letter-spacing: 1px; }
-    .hc-dot { width: 8px; height: 8px; border-radius: 50%; background: #22C55E; }
-    .hc-stat { margin-bottom: 24px; }
-    .hc-num {
-      font-size: 2.6rem;
-      font-weight: 900;
-      letter-spacing: -2px;
-      line-height: 1;
+    .hero-photo-badge {
+      position: absolute; top: 16px; left: 16px;
+      background: var(--blue); color: #fff;
+      font-size: 0.72rem; font-weight: 700;
+      padding: 6px 12px; border-radius: 99px;
+      box-shadow: 0 4px 14px rgba(15,23,42,0.2);
     }
-    .hc-num span { color: var(--blue); }
-    .hc-desc { font-size: 0.82rem; color: #94A3B8; margin-top: 5px; }
-    .hc-list { display: flex; flex-direction: column; gap: 11px; }
-    .hc-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.85rem;
-      color: #CBD5E1;
+    .hero-photo-cap {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      padding: 14px 18px;
     }
-    .hc-item-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--blue); flex-shrink: 0; }
+    .hero-photo-cap strong { display: block; font-size: 0.95rem; color: var(--dark); }
+    .hero-photo-cap span { font-size: 0.8rem; color: var(--gray); }
+    .trust-strip { background: var(--dark); color: #CBD5E1; padding: 20px 0; }
+    .trust-strip .container { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .trust-item { display: flex; gap: 10px; align-items: flex-start; font-size: 0.82rem; line-height: 1.4; }
+    .trust-item b { display: block; color: #fff; font-size: 0.88rem; }
+    .trust-dot { width: 8px; height: 8px; border-radius: 50%; background: #34D399; flex: none; margin-top: 6px; }
 
     /* DIVIDER */
     .divider { height: 1px; background: var(--border); }
@@ -919,7 +925,12 @@
       .ai-starter-banner { flex-direction: column; align-items: flex-start; gap: 16px; }
       .ai-starter-right { flex-direction: row; align-items: center; gap: 16px; }
       .hero .container { grid-template-columns: 1fr; gap: 0; }
-      .hero-visual { display: none; }
+      .hero-visual { order: -1; margin-bottom: 20px; justify-content: flex-start; }
+      .hero-photo { display: flex; align-items: center; gap: 14px; max-width: none; background: none; box-shadow: none; border: none; border-radius: 0; overflow: visible; }
+      .hero-photo img { width: 64px; height: 64px; aspect-ratio: 1; border-radius: 50%; flex: none; object-position: 50% 12%; border: 1px solid var(--border); box-shadow: 0 4px 12px rgba(15,23,42,0.12); background: #E8E4DF; }
+      .hero-photo-badge { display: none; }
+      .hero-photo-cap { position: static; background: none; padding: 0; border: none; }
+      .trust-strip .container { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
       .hero { padding: 52px 0 40px; }
       .two-col { grid-template-columns: 1fr; gap: 36px; }
       .services-grid { grid-template-columns: 1fr; }
@@ -1048,35 +1059,36 @@
   <section class="hero">
     <div class="container">
       <div class="hero-text">
-        <div class="hero-label">Consulente AI freelance · Italia</div>
-        <h1>Consulente AI per PMI.<br><span class="accent">Capisci prima.</span><br>Poi decidi.</h1>
-        <p class="hero-sub">Non devi sapere cos'è un agente, un LLM o un workflow. Sono un consulente AI freelance: ascolto come lavora la tua PMI o il tuo studio professionale, capisco la tua situazione, e ti dico onestamente se e dove l'AI può fare la differenza. Poi decidiamo insieme il passo successivo, se c'è.</p>
-        <p class="hero-promise">Inizia con 15 minuti gratuiti. Capiamo se posso aiutarti — prima di qualsiasi impegno.</p>
+        <div class="hero-label">Consulente AI per PMI e studi professionali</div>
+        <h1>Capisci dove l'AI ti aiuta <span class="accent">davvero.</span> <span class="nw">Prima di spendere.</span></h1>
+        <p class="hero-sub">Sono Sebastiano, consulente AI. Da anni testo strumenti e realizzo progetti sul campo per PMI e studi professionali, per capire dove l'AI serve davvero — e dove no. Niente tecnicismi, niente promesse: prima ascolto, poi ti dico come la vedo.</p>
+        <p class="hero-promise">15 minuti gratuiti per conoscerci, in videochiamata o di persona in Veneto.</p>
         <div class="hero-actions">
-          <a href="prenota.html" class="btn-primary" onclick="return openCalendly('https://calendly.com/automiatech-info')">Prima parliamoci →</a>
-          <a href="#come-lavoro" class="btn-ghost">Come funziona →</a>
+          <a href="prenota.html" class="btn-primary" onclick="return openCalendly('https://calendly.com/automiatech-info')">Prenota 15 minuti gratuiti →</a>
+          <a href="testimonianze.html" class="btn-ghost">Casi studio →</a>
         </div>
       </div>
       <div class="hero-visual">
-        <div class="hero-card">
-          <div class="hero-card-top">
-            <div class="hc-label">Esperienza sul campo</div>
-            <div class="hc-dot"></div>
-          </div>
-          <div class="hc-stat">
-            <div class="hc-num">30<span>+</span></div>
-            <div class="hc-desc">tool AI testati personalmente</div>
-          </div>
-          <div class="hc-list">
-            <div class="hc-item"><div class="hc-item-dot"></div>Agenti AI, chatbot, automazioni</div>
-            <div class="hc-item"><div class="hc-item-dot"></div>Workflow n8n, Make, Zapier</div>
-            <div class="hc-item"><div class="hc-item-dot"></div>LLM: Claude, GPT, Gemini e altri</div>
-            <div class="hc-item"><div class="hc-item-dot"></div>Anni di progetti reali, non slide</div>
-          </div>
+        <div class="hero-photo">
+          <span class="hero-photo-badge">Parli direttamente con me</span>
+          <picture>
+            <source type="image/webp" srcset="sebastiano.webp">
+            <img src="sebastiano.jpg" alt="Sebastiano Facco, consulente AI per PMI e professionisti italiani" width="896" height="876" fetchpriority="high">
+          </picture>
+          <div class="hero-photo-cap"><strong>Sebastiano Facco</strong><span>Consulente AI</span></div>
         </div>
       </div>
     </div>
   </section>
+
+  <div class="trust-strip">
+    <div class="container">
+      <div class="trust-item"><span class="trust-dot"></span><span><b>Prezzi pubblici</b>da 79 € · IVA esclusa</span></div>
+      <div class="trust-item"><span class="trust-dot"></span><span><b>Progetto consegnato · agosto 2026</b>assistente WhatsApp per un CAF (TV)</span></div>
+      <div class="trust-item"><span class="trust-dot"></span><span><b>Nessun intermediario</b>parli sempre con me</span></div>
+      <div class="trust-item"><span class="trust-dot"></span><span><b>P.IVA 03996090274</b>Privacy e dati in chiaro</span></div>
+    </div>
+  </div>
 
   <div class="divider"></div>
 
@@ -1544,7 +1556,7 @@
         </div>
       </div>
 
-      <p style="margin-top:26px; font-size:0.85rem; color:var(--gray); text-align:center; max-width:640px; margin-left:auto; margin-right:auto; line-height:1.6;">Prezzi IVA esclusa. Prima di qualsiasi preventivo si parla mezz'ora: se non vedo un ritorno concreto per la tua attività, te lo dico e non ti propongo niente.</p>
+      <p style="margin-top:26px; font-size:0.85rem; color:var(--gray); text-align:center; max-width:640px; margin-left:auto; margin-right:auto; line-height:1.6;">Prezzi IVA esclusa. Prima di qualsiasi preventivo ci sentiamo: 15 minuti gratuiti per conoscerci, in videochiamata o di persona in Veneto. Se non vedo un ritorno concreto per la tua attività, te lo dico e non ti propongo niente.</p>
     </div>
   </section>
 
@@ -1646,7 +1658,7 @@
     <div class="container glow-cta-inner">
       <div class="glow-cta-tag">Pronto a iniziare?</div>
       <h2 class="glow-cta-title">15 minuti.<br><span class="glow-gradient">Gratuiti. Senza impegno.</span></h2>
-      <p class="glow-cta-sub">Raccontami come lavori. Capiamo insieme se c'è qualcosa che posso fare per te — poi decidi tu.</p>
+      <p class="glow-cta-sub">15 minuti gratuiti per conoscerci, in videochiamata o di persona in Veneto. Poi decidi tu.</p>
       <a href="prenota.html" class="glow-cta-btn" onclick="return openCalendly('https://calendly.com/automiatech-info')">Prenota la call gratuita →</a>
     </div>
   </section>
@@ -1899,7 +1911,7 @@
         "@id": "https://automiatech.it/#business",
         "name": "AutomIA",
         "alternateName": "AutomIA — Sebastiano Facco",
-        "description": "Consulente AI freelance per PMI, studi professionali e artigiani italiani. Realizza assistenti WhatsApp per aziende (attivazione 1.500 € più 150 € al mese di servizio), automazioni di processo da 800 € e agenti AI su misura; la consulenza per capire dove l'AI conviene davvero parte da 120 € l'ora. Non è un'agenzia: si parla direttamente con Sebastiano Facco, e i prezzi sono pubblicati sul sito.",
+        "description": "Consulente AI per PMI e studi professionali. Realizza assistenti WhatsApp per aziende (attivazione 1.500 € più 150 € al mese di servizio), automazioni di processo da 800 € e agenti AI su misura; la consulenza per capire dove l'AI conviene davvero parte da 120 € l'ora. Non è un'agenzia: si parla direttamente con Sebastiano Facco, e i prezzi sono pubblicati sul sito.",
         "slogan": "Prima ascolto. Poi propongo. Non il contrario.",
         "url": "https://automiatech.it/",
         "logo": "https://automiatech.it/logo-face.jpg",
@@ -1950,7 +1962,7 @@
             {
               "@type": "Offer",
               "name": "Prima call conoscitiva",
-              "description": "15 minuti gratuiti per raccontare come lavori e capire insieme se c'è qualcosa su cui posso aiutarti. Zero impegno.",
+              "description": "15 minuti gratuiti per conoscerci, in videochiamata o di persona in Veneto. Raccontami come lavori e capiamo insieme se c'è qualcosa su cui posso aiutarti. Zero impegno.",
               "price": "0",
               "priceCurrency": "EUR",
               "availability": "https://schema.org/InStock",
@@ -2139,7 +2151,7 @@
         "@id": "https://automiatech.it/#website",
         "url": "https://automiatech.it/",
         "name": "AutomIA",
-        "description": "Sito di AutomIA, consulente AI per PMI e professionisti italiani.",
+        "description": "Sito di AutomIA, consulente AI per PMI e studi professionali.",
         "inLanguage": "it-IT",
         "publisher": { "@id": "https://automiatech.it/#business" }
       },
@@ -2147,8 +2159,8 @@
         "@type": "WebPage",
         "@id": "https://automiatech.it/#webpage",
         "url": "https://automiatech.it/",
-        "name": "AutomIA · Consulente AI per PMI italiane | Sebastiano Facco",
-        "description": "Consulente AI freelance per PMI e professionisti italiani. Capisci dove l'AI fa davvero la differenza nella tua attività, prima di spendere.",
+        "name": "Consulente AI per PMI e studi professionali | AutomIA",
+        "description": "Consulente AI per PMI e studi professionali. Capisci dove l'AI ti aiuta davvero — e dove no — prima di spendere. 15 minuti gratuiti, anche di persona in Veneto.",
         "inLanguage": "it-IT",
         "datePublished": "2026-06-03",
         "dateModified": "2026-08-18",

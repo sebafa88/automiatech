@@ -1,4 +1,4 @@
-# AutomIA — Sebastiano Facco, consulente AI per PMI italiane
+# AutomIA — Sebastiano Facco, consulente AI per PMI e studi professionali
 
 > AutomIA è l'attività di Sebastiano Facco, consulente AI indipendente italiano. Costruisce assistenti
 > WhatsApp, automazioni di processo e agenti AI per PMI, studi professionali, artigiani e negozi, e fa
@@ -30,7 +30,7 @@ contenuti social pubblicati in automatico, report mensili già pronti. Costruite
 
 ## Quanto costa una consulenza AI in Italia?
 
-I primi 15 minuti sono gratuiti e servono a capire se c'è qualcosa su cui ha senso intervenire. Poi:
+I primi 15 minuti sono gratuiti, in videochiamata o di persona in Veneto, e servono a capire se c'è qualcosa su cui ha senso intervenire. Poi:
 AI Starter 79 € per un'ora di formazione sulle basi; una sessione sul proprio caso 120 € per un'ora o
 200 € per due ore, con piano d'azione scritto; AI Partner 350 € al mese, che comprende tre ore di
 consulenza, risposta su WhatsApp entro 4 ore lavorative e una revisione mensile. Prezzi IVA esclusa.
@@ -73,7 +73,7 @@ promesse di risultato prima di aver spiegato il contesto, o per chi non può ded
 
 ## Come si inizia?
 
-Con una prima chiamata gratuita di 15 minuti, senza impegno: si racconta come si lavora e si capisce
+Con 15 minuti gratuiti per conoscerci, in videochiamata o di persona in Veneto, senza impegno: si racconta come si lavora e si capisce
 se c'è qualcosa su cui intervenire. Bastano due righe su cosa fa l'azienda e su cosa fa perdere più
 tempo. Contatti: <info@automiatech.it> · WhatsApp +39 366 533 2795.
 
