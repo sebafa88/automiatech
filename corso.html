@@ -419,6 +419,14 @@
       display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
     }
     footer p { color: var(--gray); font-size: 0.82rem; }
+    .footer-legal { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15em 0;
+                    color: var(--gray); font-size: 0.82rem; line-height: 1.65; max-width: 100%; }
+    .footer-legal span:not(:last-child)::after { content: "·"; margin: 0 0.5em; }
+    .footer-legal a { color: inherit; }
+    @media (max-width: 700px) {
+      .footer-legal { font-size: 0.78rem; }
+    }
+
     footer a { color: var(--gray); text-decoration: none; }
     footer a:hover { color: var(--blue); }
 
@@ -627,7 +635,7 @@
   <!-- FOOTER -->
   <footer>
     <div class="container">
-      <p>© 2026 AutomIA — <a href="mailto:info@automiatech.it">info@automiatech.it</a></p>
+      <p class="footer-legal"><span>© 2026 Sebastiano Facco – AutomIA</span><span>P.IVA 03996090274</span><span><a href="mailto:info@automiatech.it">info@automiatech.it</a></span><span><a href="privacy.html">Privacy Policy</a></span></p>
       <p><a href="privacy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a></p>
     </div>
   </footer>

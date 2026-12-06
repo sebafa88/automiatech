@@ -191,6 +191,14 @@
       align-items: center; flex-wrap: wrap; gap: 12px;
     }
     footer p { color: var(--gray); font-size: 0.82rem; }
+    .footer-legal { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15em 0;
+                    color: var(--gray); font-size: 0.82rem; line-height: 1.65; max-width: 100%; }
+    .footer-legal span:not(:last-child)::after { content: "·"; margin: 0 0.5em; }
+    .footer-legal a { color: inherit; }
+    @media (max-width: 700px) {
+      .footer-legal { font-size: 0.78rem; }
+    }
+
 
     /* STICKY MOBILE CTA */
     .sticky-mobile-cta { display: none; }
@@ -599,7 +607,7 @@
       <a href="index.html" class="brand">
         <img src="logo-face.jpg" alt="AutomIA - Consulente AI per PMI italiane" class="footer-logo" width="150" height="58">
       </a>
-      <p>© 2026 AutomIA · <a href="privacy.html" target="_blank" rel="noopener noreferrer" style="color:var(--gray);">Privacy Policy</a></p>
+      <p class="footer-legal"><span>© 2026 Sebastiano Facco – AutomIA</span><span>P.IVA 03996090274</span><span><a href="mailto:info@automiatech.it">info@automiatech.it</a></span><span><a href="privacy.html" target="_blank" rel="noopener noreferrer" style="color:var(--gray);">Privacy Policy</a></span></p>
     </div>
   </footer>
 
