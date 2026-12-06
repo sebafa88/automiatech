@@ -69,7 +69,7 @@ quello che l'assistente può e non può fare è definito per iscritto insieme al
 Ha senso per chi ha clienti che scrivono o telefonano, richieste da smistare, appuntamenti da fissare
 o attività ripetitive che tornano ogni giorno: CAF e patronati, officine, hotel, studi professionali,
 negozi, locali. Non ha senso per chi cerca qualcuno che faccia tutto senza mai parlarne, per chi vuole
-promesse di risultato prima di aver spiegato il contesto, o per chi non può dedicare neanche 15 minuti.
+promesse di risultato prima di aver spiegato il contesto, o per chi non può dedicare mezz'ora.
 
 ## Come si inizia?
 
