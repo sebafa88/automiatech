@@ -107,22 +107,28 @@
       gap: 72px;
       align-items: center;
     }
-    .hero-label {
-      display: inline-flex;
+    .hero h1 .hero-label {
+      display: flex;
       align-items: center;
       gap: 8px;
+      width: fit-content;
+      max-width: 100%;
       font-size: 0.8rem;
       font-weight: 600;
+      line-height: 1.6;
       color: var(--blue);
-      margin-bottom: 22px;
+      margin: 4.77px 0 22px;
       text-transform: uppercase;
       letter-spacing: 0.8px;
+      text-wrap: wrap;
     }
-    .hero-label::before {
+    .hero h1 .hero-label::before {
       content: '';
-      width: 6px; height: 6px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       background: var(--blue);
+      flex: none;
     }
     .hero h1 {
       font-size: clamp(2.1rem, 3.8vw, 3rem);
@@ -130,6 +136,10 @@
       line-height: 1.1;
       letter-spacing: -1.5px;
       margin-bottom: 22px;
+      container-type: inline-size;
+    }
+    @container (max-width: 364px) {
+      .hero h1 .hero-label { margin-top: 0; }
     }
     .hero h1 .accent { color: var(--blue); }
     .hero-sub {
@@ -1059,8 +1069,7 @@
   <section class="hero">
     <div class="container">
       <div class="hero-text">
-        <div class="hero-label">Consulente AI per PMI e studi professionali</div>
-        <h1>Capisci dove l'AI ti aiuta <span class="accent">davvero.</span> <span class="nw">Prima di spendere.</span></h1>
+        <h1><span class="hero-label">Consulente AI per PMI e studi professionali</span>Capisci dove l'AI ti aiuta <span class="accent">davvero.</span> <span class="nw">Prima di spendere.</span></h1>
         <p class="hero-sub">Sono Sebastiano, consulente AI. Da anni testo strumenti e realizzo progetti sul campo per PMI e studi professionali, per capire dove l'AI serve davvero — e dove no. Niente tecnicismi, niente promesse: prima ascolto, poi ti dico come la vedo.</p>
         <p class="hero-promise">15 minuti gratuiti per conoscerci, in videochiamata o di persona in Veneto.</p>
         <div class="hero-actions">
