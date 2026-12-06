@@ -719,13 +719,16 @@
       border-radius: 16px;
       overflow: hidden;
       background: var(--white);
+      box-shadow: 0 14px 36px -18px rgba(15,23,42,0.22);
     }
     .face-img {
       width: 100%;
-      height: 300px;
+      height: auto;
+      aspect-ratio: 896 / 876;
       object-fit: cover;
-      object-position: center 10%;
+      object-position: center 12%;
       display: block;
+      background: #E8E4DF;
     }
     .face-card-body {
       padding: 20px 24px;
@@ -1313,9 +1316,10 @@
         <div class="about-text">
           <div class="section-tag">Chi sono</div>
           <h2 class="section-title" style="margin-bottom:20px;">Sebastiano Facco.<br>Ho passato anni a testare l'AI per capire cosa funziona davvero.</h2>
-          <p>Ho una formazione nell'IT e nelle telecomunicazioni, con anni di lavoro a fianco di PMI, studi professionali e freelance italiani — non startup da copertina. Da quando l'AI ha iniziato a diventare qualcosa di concreto e applicabile, mi sono immerso: ho testato decine di strumenti, costruito automazioni, configurato agenti, e soprattutto ho imparato a distinguere quello che funziona da quello che è solo hype.</p>
-          <p>Ho costruito agenti AI per gestione clienti, sistemi di risposta automatica, workflow che collegano strumenti diversi, assistenti personalizzati su dati aziendali. Ogni progetto mi ha insegnato qualcosa che non si trova nelle documentazioni ufficiali.</p>
-          <p>Oggi metto questa esperienza al servizio di chi vuole capire l'AI senza perdersi nel rumore. Non ho interessi commerciali da difendere: se uno strumento fa schifo, lo dico. Se l'AI non è la soluzione giusta per un problema, lo dico anche quello.</p>
+          <p>Per anni ho lavorato nel commerciale, a fianco di piccole imprese, studi professionali e freelance italiani — non startup da copertina. Vengo dalle telecomunicazioni, non dall'informatica: non parlo da tecnico, parlo la tua lingua.</p>
+          <p>Quando l'AI ha iniziato a diventare qualcosa di concreto e applicabile, mi sono immerso: ho testato decine di strumenti, costruito automazioni, configurato agenti (per gestione clienti, risposte automatiche, assistenti su dati aziendali), e soprattutto ho imparato a distinguere quello che funziona da quello che è solo hype.</p>
+          <p>Oggi metto questa esperienza al servizio di chi vuole capire dove l'AI aiuta davvero la propria attività — e dove no — senza perdersi nel rumore. Non ho interessi commerciali da difendere: se uno strumento non funziona, lo dico. Se l'AI non è la soluzione giusta per un problema, lo dico anche quello. E quando ha senso costruire qualcosa, lo costruiamo insieme.</p>
+          <p>Se vuoi, iniziamo con 15 minuti gratuiti per conoscerci, in videochiamata o di persona in Veneto.</p>
 
           <div class="about-stats">
             <div class="about-stat">
@@ -1331,27 +1335,29 @@
               <div class="about-stat-label">Automazioni costruite</div>
             </div>
             <div class="about-stat">
-              <div class="about-stat-num">0</div>
-              <div class="about-stat-label">Consulenze preconfezionate</div>
+              <div class="about-stat-num">1</div>
+              <div class="about-stat-label">Persona con cui parli, dall'inizio alla fine</div>
             </div>
           </div>
         </div>
 
         <div>
           <div class="face-card">
-            <img src="photo.jpg" alt="Sebastiano Facco, consulente AI freelance per PMI e professionisti italiani" class="face-img" loading="lazy" width="1544" height="1570">
+            <picture>
+              <source type="image/webp" srcset="sebastiano.webp">
+              <img src="sebastiano.jpg" alt="Sebastiano Facco, consulente AI per PMI e professionisti italiani" class="face-img" loading="lazy" width="896" height="876">
+            </picture>
             <div class="face-card-body">
               <div class="face-card-name">Sebastiano Facco</div>
               <div class="face-card-role">Consulente AI · automiatech.it</div>
               <div class="face-card-tags">
-                <span class="tag">IT & TLC</span>
-                <span class="tag">4+ anni AI</span>
+                <span class="tag">4+ anni con l'AI</span>
                 <span class="tag">30+ tool testati</span>
               </div>
             </div>
           </div>
 
-          <p style="margin-top: 24px; font-size: 0.88rem; color: var(--gray); line-height: 1.72; border-left: 3px solid var(--blue); padding-left: 14px;">Non vengo dall'informatica. Vengo da anni di commerciale — dove i clienti mi fermavano spesso con "ma tu come fai?", "mi aiuti con questo?", "si potrebbe automatizzare quella cosa?". Piano piano ho capito che il libero professionista e la piccola azienda non cercano un tecnico: cercano qualcuno con cui ragionare. Ed è esattamente questa prospettiva che porto: non codice, non complessità — solo strumenti che fanno la differenza nella tua giornata, costruiti sulla conoscenza del tuo mestiere.</p>
+          <p style="margin-top: 24px; font-size: 0.88rem; color: var(--gray); line-height: 1.72; border-left: 3px solid var(--blue); padding-left: 14px;">Nel commerciale i clienti mi fermavano spesso con "ma tu come fai?", "mi aiuti con questo?", "si potrebbe automatizzare quella cosa?". Piano piano ho capito che il libero professionista e la piccola azienda non cercano un tecnico: cercano qualcuno con cui ragionare, nella loro lingua. Ed è esattamente questa prospettiva che porto: poche parole difficili, solo strumenti che fanno la differenza nella tua giornata, costruiti sulla conoscenza del tuo mestiere.</p>
 
           <p class="tool-chip-label" style="margin-top: 28px;">Strumenti che conosco bene</p>
           <div class="tool-chips">
@@ -2116,9 +2122,9 @@
         "@id": "https://automiatech.it/#sebastiano",
         "name": "Sebastiano Facco",
         "jobTitle": "Consulente AI",
-        "description": "Consulente AI indipendente per PMI, studi professionali e artigiani italiani. Formazione in IT e telecomunicazioni, oltre 30 tool AI testati sul campo e più di 20 automazioni costruite. Lavora da solo: nessuna agenzia, nessun intermediario.",
+        "description": "Consulente AI per PMI e studi professionali. Indipendente, lavora anche con artigiani italiani. Oltre 30 tool AI testati sul campo e più di 20 automazioni costruite. Lavora da solo: nessuna agenzia, nessun intermediario.",
         "url": "https://automiatech.it/",
-        "image": "https://automiatech.it/photo.jpg",
+        "image": "https://automiatech.it/sebastiano.jpg",
         "email": "info@automiatech.it",
         "telephone": "+393665332795",
         "nationality": { "@type": "Country", "name": "Italia" },
