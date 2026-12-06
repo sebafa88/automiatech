@@ -21,7 +21,7 @@
 - **Automazione di processo** — **da 800 €**. Preventivi generati da un form del sito, email che
   partono al momento giusto, dati che passano tra gestionale, email e fogli di calcolo, contenuti
   social pubblicati automaticamente, report mensili già pronti. Costruite su n8n, Make o Zapier.
-- **Progetti più complessi** — **valutati caso per caso, senza listino**. Integrazioni con il
+- **Progetti più complessi** — **valutati caso per caso, senza prezzo fisso**. Integrazioni con il
   gestionale aziendale, più sedi, assistenti che rispondono sui documenti interni (RAG), percorsi
   continuativi. Il preventivo nasce dal ritorno concreto per l'azienda, non da un tariffario.
 

@@ -41,7 +41,7 @@ Quattro cose, tutte su misura e solo se emergono dall'analisi: assistenti WhatsA
 clienti e prenotano appuntamenti in agenda; assistenti vocali che rispondono al telefono; automazioni
 per la pubblicazione dei contenuti social; generazione automatica di preventivi. I progetti più
 complessi — integrazioni con il gestionale, più sedi, assistenti che rispondono sui documenti interni
-— si valutano caso per caso senza listino.
+— si valutano caso per caso senza prezzo fisso.
 
 ## Come funziona il metodo di lavoro?
 
