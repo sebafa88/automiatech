@@ -16,7 +16,7 @@ Qualcosa di scritto, sempre. Nella sessione da un'ora: un piano d'azione con le 
 
 ## Quali sono le formule e quanto costano?
 
-La prima chiamata di 15 minuti è gratuita e serve a capire se c'è qualcosa su cui ha senso intervenire. Poi:
+La prima chiamata di mezz'ora è gratuita e serve a capire se c'è qualcosa su cui ha senso intervenire. Poi:
 
 | Formula | Prezzo | Per chi |
 |---|---|---|
