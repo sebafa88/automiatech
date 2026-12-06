@@ -16,7 +16,7 @@ Si parte da **800 €**. Il prezzo dipende da quanti passaggi ha il processo e d
 
 ## Quanto costa un progetto complesso?
 
-Si valuta caso per caso, senza listino. Rientrano qui le integrazioni con il gestionale aziendale, le aziende con più sedi, gli assistenti che rispondono sui documenti interni e i percorsi continuativi. Il preventivo nasce dal ritorno concreto per l'azienda, non da un tariffario — e arriva scritto prima di iniziare.
+Si valuta caso per caso, senza prezzo fisso. Rientrano qui le integrazioni con il gestionale aziendale, le aziende con più sedi, gli assistenti che rispondono sui documenti interni e i percorsi continuativi. Il preventivo nasce dal ritorno concreto per l'azienda, non da un tariffario — e arriva scritto prima di iniziare.
 
 ## Quanto costa una consulenza AI?
 

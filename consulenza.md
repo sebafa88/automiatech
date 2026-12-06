@@ -35,7 +35,7 @@ No, e non è una formula di cortesia. La consulenza vale di per sé: esci con le
 
 ## Per chi non ha senso?
 
-Per chi cerca qualcuno che faccia tutto senza mai parlarne. Per chi ha già le idee chiarissime e ha bisogno solo di esecuzione veloce. Per chi vuole promesse di risultato prima di aver spiegato il contesto. E per chi non può dedicare neanche mezz'ora: senza quella mezz'ora non c'è analisi, e senza analisi qualsiasi proposta sarebbe inventata.
+Per chi cerca qualcuno che faccia tutto senza mai parlarne. Per chi ha già le idee chiarissime e ha bisogno solo di esecuzione veloce. Per chi vuole promesse di risultato prima di aver spiegato il contesto. E per chi non può dedicare neanche un confronto iniziale di 15 minuti: senza quel confronto non c'è analisi, e senza analisi qualsiasi proposta sarebbe inventata.
 
 ## Altre pagine
 

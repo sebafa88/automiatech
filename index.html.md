@@ -41,7 +41,7 @@ Quattro cose, tutte su misura e solo se emergono dall'analisi: assistenti WhatsA
 clienti e prenotano appuntamenti in agenda; assistenti vocali che rispondono al telefono; automazioni
 per la pubblicazione dei contenuti social; generazione automatica di preventivi. I progetti più
 complessi — integrazioni con il gestionale, più sedi, assistenti che rispondono sui documenti interni
-— si valutano caso per caso senza listino.
+— si valutano caso per caso senza prezzo fisso.
 
 ## Come funziona il metodo di lavoro?
 
@@ -69,7 +69,7 @@ quello che l'assistente può e non può fare è definito per iscritto insieme al
 Ha senso per chi ha clienti che scrivono o telefonano, richieste da smistare, appuntamenti da fissare
 o attività ripetitive che tornano ogni giorno: CAF e patronati, officine, hotel, studi professionali,
 negozi, locali. Non ha senso per chi cerca qualcuno che faccia tutto senza mai parlarne, per chi vuole
-promesse di risultato prima di aver spiegato il contesto, o per chi non può dedicare mezz'ora.
+promesse di risultato prima di aver spiegato il contesto, o per chi non può dedicare neanche 15 minuti.
 
 ## Come si inizia?
 

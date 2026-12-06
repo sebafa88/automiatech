@@ -21,7 +21,7 @@
 - **Automazione di processo** — **da 800 €**. Preventivi generati da un form del sito, email che
   partono al momento giusto, dati che passano tra gestionale, email e fogli di calcolo, contenuti
   social pubblicati automaticamente, report mensili già pronti. Costruite su n8n, Make o Zapier.
-- **Progetti più complessi** — **valutati caso per caso, senza listino**. Integrazioni con il
+- **Progetti più complessi** — **valutati caso per caso, senza prezzo fisso**. Integrazioni con il
   gestionale aziendale, più sedi, assistenti che rispondono sui documenti interni (RAG), percorsi
   continuativi. Il preventivo nasce dal ritorno concreto per l'azienda, non da un tariffario.
 
@@ -55,7 +55,7 @@ professionisti italiani che hanno attività ripetitive che tolgono tempo ogni gi
 capire se l'AI è rilevante per loro senza ancora sapere cosa chiedere.
 
 **Per chi non va bene.** Chi cerca qualcuno che faccia tutto senza mai parlarsi, chi ha già le idee
-chiarissime e vuole solo esecuzione veloce, chi non può dedicare neanche 30 minuti al confronto
+chiarissime e vuole solo esecuzione veloce, chi non può dedicare neanche 15 minuti al confronto
 iniziale, chi vuole promesse sui risultati prima di aver spiegato il contesto.
 
 **Casi reali.** Un CAF e patronato in provincia di Treviso usa dal 2026 un assistente WhatsApp che
