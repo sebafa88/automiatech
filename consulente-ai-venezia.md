@@ -26,7 +26,7 @@ Vengo di persona nella zona di Venezia e Mestre per il primo incontro. Per un lo
 
 ## Quanto costa?
 
-Listino pubblicato e uguale ovunque: prima chiamata di 15 minuti gratuita, consulenza da **79 €**, automazione di processo **da 800 €**, assistente WhatsApp **1.500 € + 150 € al mese** oppure **2.900 € una tantum**. Tutto nella [pagina prezzi](https://automiatech.it/prezzi.html).
+Listino pubblicato e uguale ovunque: prima chiamata di mezz'ora gratuita, consulenza da **79 €**, automazione di processo **da 800 €**, assistente WhatsApp **1.500 € + 150 € al mese** oppure **2.900 € una tantum**. Tutto nella [pagina prezzi](https://automiatech.it/prezzi.html).
 
 ## Altre pagine
 

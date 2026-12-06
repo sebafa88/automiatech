@@ -11,7 +11,7 @@ L'attivazione costa 1.500 € e il servizio 150 € al mese. Nell'attivazione c'
 
 ## Quanto costa una consulenza AI?
 
-I primi 15 minuti sono gratuiti e servono a capire se posso esserti utile. Poi: l'AI Starter, un'ora di formazione sulle basi, costa 79 €; una sessione di consulenza sul tuo caso costa 120 € per un'ora o 200 € per due ore; se vuoi un consulente sempre disponibile, l'AI Partner costa 350 € al mese e comprende tre ore di consulenza, la risposta su WhatsApp entro 4 ore lavorative e una revisione mensile. Prezzi IVA esclusa.
+La prima mezz'ora è gratuita e serve a capire se posso esserti utile. Poi: l'AI Starter, un'ora di formazione sulle basi, costa 79 €; una sessione di consulenza sul tuo caso costa 120 € per un'ora o 200 € per due ore; se vuoi un consulente sempre disponibile, l'AI Partner costa 350 € al mese e comprende tre ore di consulenza, la risposta su WhatsApp entro 4 ore lavorative e una revisione mensile. Prezzi IVA esclusa.
 
 ## Quanto costa automatizzare un processo?
 
@@ -67,4 +67,4 @@ Non per forza. L'assistente WhatsApp e le automazioni sulle email funzionano anc
 
 ## Come funziona il primo contatto?
 
-Mi scrivi due righe su cosa fai e cosa ti fa perdere più tempo, via modulo, email o WhatsApp. Ti rispondo io entro 24 ore, senza intermediari, e se vedo qualcosa di concreto ci sentiamo un quarto d'ora. Se invece non vedo un ritorno vero per la tua attività te lo dico e non ti propongo niente.
+Mi scrivi due righe su cosa fai e cosa ti fa perdere più tempo, via modulo, email o WhatsApp. Ti rispondo io entro 24 ore, senza intermediari, e se vedo qualcosa di concreto ci sentiamo una mezz'ora. Se invece non vedo un ritorno vero per la tua attività te lo dico e non ti propongo niente.

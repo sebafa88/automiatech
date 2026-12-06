@@ -20,7 +20,7 @@ Si valuta caso per caso, senza listino. Rientrano qui le integrazioni con il ges
 
 ## Quanto costa una consulenza AI?
 
-I primi **15 minuti sono gratuiti** e servono a capire se posso esserti utile. Da lì in poi ci sono quattro formule, e ognuna consegna qualcosa di scritto.
+La prima **mezz'ora è gratuita** e serve a capire se posso esserti utile. Da lì in poi ci sono quattro formule, e ognuna consegna qualcosa di scritto.
 
 | Formula | Prezzo | Cosa esce |
 |---|---|---|

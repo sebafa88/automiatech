@@ -24,7 +24,7 @@ A Padova e provincia vengo volentieri di persona per il primo incontro: guardare
 
 ## Quanto costa?
 
-Prezzi pubblicati e uguali ovunque: consulenza da **79 €**, sessione sul tuo caso **120 € l'ora**, automazione di processo **da 800 €**, assistente WhatsApp **1.500 € + 150 € al mese** oppure **2.900 € una tantum**. La prima chiamata di 15 minuti è gratuita. Tutto il listino nella [pagina prezzi](https://automiatech.it/prezzi.html).
+Prezzi pubblicati e uguali ovunque: consulenza da **79 €**, sessione sul tuo caso **120 € l'ora**, automazione di processo **da 800 €**, assistente WhatsApp **1.500 € + 150 € al mese** oppure **2.900 € una tantum**. La prima chiamata di mezz'ora è gratuita. Tutto il listino nella [pagina prezzi](https://automiatech.it/prezzi.html).
 
 ## Altre pagine
 

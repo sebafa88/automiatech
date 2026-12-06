@@ -4,9 +4,9 @@
 
 *Pagina aggiornata il 18 agosto 2026 · <https://automiatech.it/come-lavoro.html>*
 
-## Fase 1 — La prima chiamata: 15 minuti, gratuita
+## Fase 1 — La prima chiamata: mezz'ora, gratuita
 
-Mi scrivi due righe su cosa fai e cosa ti fa perdere più tempo, via modulo, email o WhatsApp. Ti rispondo io entro 24 ore, senza intermediari. Se vedo qualcosa di concreto ci sentiamo un quarto d'ora; se non vedo un ritorno vero per la tua attività te lo dico e non ti propongo niente.
+Mi scrivi due righe su cosa fai e cosa ti fa perdere più tempo, via modulo, email o WhatsApp. Ti rispondo io entro 24 ore, senza intermediari. Se vedo qualcosa di concreto ci sentiamo una mezz'ora; se non vedo un ritorno vero per la tua attività te lo dico e non ti propongo niente.
 
 ## Fase 2 — L'analisi: si parte da come lavori oggi
 

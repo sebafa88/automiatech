@@ -24,7 +24,7 @@ In provincia di Treviso vengo di persona, e per il primo incontro lo trovo utile
 
 ## Quanto costa?
 
-Gli stessi prezzi che valgono ovunque, pubblicati: assistente WhatsApp **1.500 € di attivazione + 150 € al mese** oppure **2.900 € una tantum**, automazione di processo **da 800 €**, consulenza da 79 € e prima chiamata di 15 minuti gratuita. Nessun sovrapprezzo per la trasferta in provincia. Dettaglio completo nella [pagina prezzi](https://automiatech.it/prezzi.html).
+Gli stessi prezzi che valgono ovunque, pubblicati: assistente WhatsApp **1.500 € di attivazione + 150 € al mese** oppure **2.900 € una tantum**, automazione di processo **da 800 €**, consulenza da 79 € e prima chiamata di mezz'ora gratuita. Nessun sovrapprezzo per la trasferta in provincia. Dettaglio completo nella [pagina prezzi](https://automiatech.it/prezzi.html).
 
 ## Altre pagine
 

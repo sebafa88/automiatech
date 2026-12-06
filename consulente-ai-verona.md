@@ -10,7 +10,7 @@ Sono Sebastiano Facco, consulente AI indipendente. Lavoro con micro-imprese e li
 
 ## Come si comincia?
 
-Con una chiamata di 15 minuti, gratuita, in cui mi racconti come lavori e cosa ti porta via più tempo. Se vedo qualcosa di concreto ci vediamo, altrimenti te lo dico e non ti propongo niente — è capitato e ricapiterà.
+Con una chiamata di mezz'ora, gratuita, in cui mi racconti come lavori e cosa ti porta via più tempo. Se vedo qualcosa di concreto ci vediamo, altrimenti te lo dico e non ti propongo niente — è capitato e ricapiterà.
 
 ## Quali attività hanno più da guadagnare?
 
