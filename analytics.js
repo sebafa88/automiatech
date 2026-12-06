@@ -41,8 +41,8 @@
     '.cookie-actions button:hover{opacity:.85}' +
     '.cookie-actions .cookie-refuse{background:transparent;border:1.5px solid #475569;color:#94A3B8}';
 
-  var HTML = '<p>Questo sito utilizza cookie tecnici per il funzionamento e Google Fonts per la ' +
-    'tipografia. Nessun cookie di profilazione. <a href="privacy.html">Privacy Policy</a></p>' +
+  var HTML = '<p>Questo sito utilizza cookie tecnici per il funzionamento e, solo con il tuo consenso, ' +
+    'Google Analytics per statistiche anonime. Nessun cookie di profilazione. <a href="privacy.html">Privacy Policy</a></p>' +
     '<div class="cookie-actions">' +
     '<button type="button" data-cookie="accept">Accetta</button>' +
     '<button type="button" class="cookie-refuse" data-cookie="refuse">Rifiuta non essenziali</button>' +
